@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="..\..\include\zasm\base\immediate.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\instruction.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\label.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\memory.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\meta.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\mode.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\operand.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\base\register.hpp">
+      <Filter>baee</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\bitsize.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\enumflags.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\errors.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\expected.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\filestream.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\math.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\memorystream.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\objectpool.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\packed.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\stream.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\stringpool.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\core\strongtype.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\decoder\decoder.hpp">
+      <Filter>decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\encoder\encoder.hpp">
+      <Filter>encoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\formatter\formatter.hpp">
+      <Filter>formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\align.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\data.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\embeddedlabel.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\instruction.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\labeldata.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\node.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\observer.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\program.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\saverestore.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\section.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\program\sentinel.hpp">
+      <Filter>program</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\serialization\serializer.hpp">
+      <Filter>serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\assembler.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\emitter.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\memory.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\meta.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\mnemonic.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\register.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\x86\x86.hpp">
+      <Filter>x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\zasm\zasm.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="baee">
+      <UniqueIdentifier>{d04bbc88-95e4-4007-871b-59b844d75654}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core">
+      <UniqueIdentifier>{5f7c3ab5-2396-4999-8b06-aa0df76c52ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="decoder">
+      <UniqueIdentifier>{7390eba8-72dc-4282-9524-53eccb6fde21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="encoder">
+      <UniqueIdentifier>{67213350-bc39-4a4a-8e2f-d2a67bae89b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="formatter">
+      <UniqueIdentifier>{777713fa-4772-4a15-8ab3-e76c81dc0410}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="program">
+      <UniqueIdentifier>{2939c4a5-d8e3-4787-90fa-6d49d4a64542}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="serialization">
+      <UniqueIdentifier>{a7229c4f-7f29-4d36-97b6-971ed608396b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="x86">
+      <UniqueIdentifier>{dd099abc-6b93-4cf1-b621-1a4863ac87ae}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="core\error.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\filestream.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\memorystream.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="decoder\decoder.cpp">
+      <Filter>decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="encoder\encoder.cpp">
+      <Filter>encoder</Filter>
+    </ClCompile>
+    <ClCompile Include="formatter\formatter.cpp">
+      <Filter>formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="program\data.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\instruction.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\program.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\register.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\saverestore.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\saverestore.load.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="program\saverestore.save.cpp">
+      <Filter>program</Filter>
+    </ClCompile>
+    <ClCompile Include="serialization\serializer.cpp">
+      <Filter>serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="x86\x86.assembler.cpp">
+      <Filter>x86</Filter>
+    </ClCompile>
+    <ClCompile Include="x86\x86.register.cpp">
+      <Filter>x86</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

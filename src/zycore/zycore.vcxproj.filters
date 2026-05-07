@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="..\..\include\Zycore\API\Memory.h">
+      <Filter>Api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\API\Process.h">
+      <Filter>Api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\API\Synchronization.h">
+      <Filter>Api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\API\Terminal.h">
+      <Filter>Api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\API\Thread.h">
+      <Filter>Api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\Internal\AtomicGNU.h">
+      <Filter>Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\Internal\AtomicMSVC.h">
+      <Filter>Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Zycore\Allocator.h" />
+    <ClInclude Include="..\..\include\Zycore\ArgParse.h" />
+    <ClInclude Include="..\..\include\Zycore\Atomic.h" />
+    <ClInclude Include="..\..\include\Zycore\Bitset.h" />
+    <ClInclude Include="..\..\include\Zycore\Comparison.h" />
+    <ClInclude Include="..\..\include\Zycore\Defines.h" />
+    <ClInclude Include="..\..\include\Zycore\Format.h" />
+    <ClInclude Include="..\..\include\Zycore\LibC.h" />
+    <ClInclude Include="..\..\include\Zycore\List.h" />
+    <ClInclude Include="..\..\include\Zycore\Object.h" />
+    <ClInclude Include="..\..\include\Zycore\Status.h" />
+    <ClInclude Include="..\..\include\Zycore\String.h" />
+    <ClInclude Include="..\..\include\Zycore\Types.h" />
+    <ClInclude Include="..\..\include\Zycore\Vector.h" />
+    <ClInclude Include="..\..\include\Zycore\Zycore.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Allocator.c" />
+    <ClCompile Include="ArgParse.c" />
+    <ClCompile Include="Bitset.c" />
+    <ClCompile Include="Format.c" />
+    <ClCompile Include="List.c" />
+    <ClCompile Include="String.c" />
+    <ClCompile Include="Vector.c" />
+    <ClCompile Include="Zycore.c" />
+    <ClCompile Include="API\Memory.c">
+      <Filter>Api</Filter>
+    </ClCompile>
+    <ClCompile Include="API\Process.c">
+      <Filter>Api</Filter>
+    </ClCompile>
+    <ClCompile Include="API\Synchronization.c">
+      <Filter>Api</Filter>
+    </ClCompile>
+    <ClCompile Include="API\Terminal.c">
+      <Filter>Api</Filter>
+    </ClCompile>
+    <ClCompile Include="API\Thread.c">
+      <Filter>Api</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Api">
+      <UniqueIdentifier>{e11e4f3c-2a37-4177-a9cd-a5f0f7465c3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Internal">
+      <UniqueIdentifier>{4b04b240-bfc2-4ae0-9de7-635c7be4410b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
